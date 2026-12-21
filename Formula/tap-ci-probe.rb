@@ -4,11 +4,19 @@ class TapCiProbe < Formula
   license "MIT"
 
   on_macos do
-    # Only Apple silicon has a release build; Intel Macs get a clear error.
+    # Only Apple silicon has a release build. Intel Macs still need a URL to
+    # load the formula; depends_on stops the install there with a clear error.
     depends_on arch: :arm64
 
-    url "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_darwin_arm64.tar.gz"
-    sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+    on_arm do
+      url "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_darwin_arm64.tar.gz"
+      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+    end
+
+    on_intel do
+      url "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_darwin_arm64.tar.gz"
+      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+    end
   end
 
   on_linux do
