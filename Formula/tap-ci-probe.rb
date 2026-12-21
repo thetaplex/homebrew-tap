@@ -10,12 +10,12 @@ class TapCiProbe < Formula
 
     on_arm do
       url "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_darwin_arm64.tar.gz"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "aba9ced2dee8d27fecca3dc7feb1a7f9a52caefa1eb46f3271ea66b6e0e6953f"
     end
 
     on_intel do
       url "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_darwin_arm64.tar.gz"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "aba9ced2dee8d27fecca3dc7feb1a7f9a52caefa1eb46f3271ea66b6e0e6953f"
     end
   end
 
@@ -32,10 +32,10 @@ class TapCiProbe < Formula
   end
 
   def install
-    bin.install "actionlint"
+    bin.install "actionlint" => "tap-ci-probe"
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/actionlint --version")
+    assert_match version.to_s, shell_output("#{bin}/tap-ci-probe --version")
   end
 end
