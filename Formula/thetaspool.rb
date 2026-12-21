@@ -9,25 +9,25 @@ class Thetaspool < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/thetaplex/thetaspool/releases/download/v0.1.0/thetaspool-aarch64-apple-darwin.tar.gz"
-      sha256 "99ffdaf1a58bf940aa6e23b2b09edddb098b3d95e06f354fd70d995abe4a5262"
+      url "https://github.com/thetaplex/thetaspool/releases/download/v0.1.1/thetaspool-aarch64-apple-darwin.tar.gz"
+      sha256 "697a37791fe1d6885af4579e88e30a0d266dc3569c85a5ee6a14583a549bb8bd"
     end
 
     on_intel do
-      url "https://github.com/thetaplex/thetaspool/releases/download/v0.1.0/thetaspool-aarch64-apple-darwin.tar.gz"
-      sha256 "99ffdaf1a58bf940aa6e23b2b09edddb098b3d95e06f354fd70d995abe4a5262"
+      url "https://github.com/thetaplex/thetaspool/releases/download/v0.1.1/thetaspool-aarch64-apple-darwin.tar.gz"
+      sha256 "697a37791fe1d6885af4579e88e30a0d266dc3569c85a5ee6a14583a549bb8bd"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/thetaplex/thetaspool/releases/download/v0.1.0/thetaspool-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "469ff78bf246a40aefa826c1ebd389b5a9b03cc0e6a104c635cb4933ce023665"
+      url "https://github.com/thetaplex/thetaspool/releases/download/v0.1.1/thetaspool-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e7fa025139dc4835d839aa4b904a7e25e5af63add2cf4a895769fbbd5456c8cb"
     end
 
     on_arm do
-      url "https://github.com/thetaplex/thetaspool/releases/download/v0.1.0/thetaspool-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6cc8b1205a8ddef007d914cf08dde3c2ba5f614d6f214a9abe0fb171f5951862"
+      url "https://github.com/thetaplex/thetaspool/releases/download/v0.1.1/thetaspool-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ba89a1478208fc53a9695fafafdb06d1840d1f7c8a0822ab2919477a7b071d0d"
     end
   end
 
