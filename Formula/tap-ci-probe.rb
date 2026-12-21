@@ -1,20 +1,25 @@
 class TapCiProbe < Formula
-  desc "Temporary formula to test this tap's CI"
+  desc "Temporary formula to test this tap CI"
   homepage "https://github.com/rhysd/actionlint"
-  version "1.7.12"
   license "MIT"
 
   on_macos do
-    on_arm do
-      url "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_darwin_arm64.tar.gz"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
-    end
+    # Only Apple silicon has a release build; Intel Macs get a clear error.
+    depends_on arch: :arm64
+
+    url "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_darwin_arm64.tar.gz"
+    sha256 "0000000000000000000000000000000000000000000000000000000000000000"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz"
       sha256 "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8"
+    end
+
+    on_arm do
+      url "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_arm64.tar.gz"
+      sha256 "325e971b6ba9bfa504672e29be93c24981eeb1c07576d730e9f7c8805afff0c6"
     end
   end
 
